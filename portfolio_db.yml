@@ -53,6 +53,7 @@
   component: ICON_COMPONENT
   selectTags:
     - achievement1
+    - certificate
     - achievement2
   metaData:
     icon: bi bi-award-fill
@@ -142,6 +143,14 @@
     - project3
     - project4
     - project5
+    - project6
+    - project7
+    - project8
+    - project9
+    - project10
+    - project11
+    - project12
+    - project13
   metaData:
     icon: bi bi-kanban-fill
 - tag: skill2
@@ -453,6 +462,110 @@
         iconClassName: bi bi-github
         link: https://github.com/a6h15hek/june-devgpt-desktop
         assistantMsg: Opening june June DevGPT++ code repository!
+- tag: project9
+  className: teal-cd wx2 hx2
+  component: PROJECTCARD
+  metaData:
+    name: ERN Boilerplate - Express, React & Material UI Starter
+    nameExtraClass: black-cd text-white
+    details: |
+      + A ready-to-use boilerplate for building web applications with <b>Express.js</b> and <b>React.js</b> on <b>Material-UI</b>.<br/><br/>
+      + Ships with a customizable theme, logging setup, actuators, predefined routes and <b>JWT based authentication</b>, so a new project starts on a solid foundation instead of a blank folder.
+    timeline: July 2024
+    moreInfo: |
+      Built after repeating the same setup for every new side project, now it is a single clone away.
+    chip:
+      - title: Github
+        iconClassName: bi bi-github
+        link: https://github.com/a6h15hek/ern-boilerplate
+        assistantMsg: Opening ERN Boilerplate code repository!
+- tag: INCOMPREHENSIONANIMATIONCARD
+  className: black-cd
+  component: INCOMPREHENSIONANIMATIONCARD
+- tag: project10
+  className: yellow-cd wx2 hx2
+  component: PROJECTCARD
+  metaData:
+    name: Super XL - Excel Manipulation with AI
+    nameExtraClass: red-cd text-white
+    details: |
+      + A web tool that lets you <b>work on excel tables using plain english</b>. Ask for a transformation and the AI writes and applies it on the sheet.<br/><br/>
+      + Handles cleaning, filtering, formula generation and reshaping of tabular data, removing the need to remember complex spreadsheet formulas.
+    timeline: August 2024
+    moreInfo: ""
+    chip:
+      - title: Github
+        iconClassName: bi bi-github
+        link: https://github.com/a6h15hek/super-xl
+        assistantMsg: Opening Super XL code repository!
+- tag: circle-pattern
+  className: cyan-cd
+  component: IMAGECARD
+  metaData:
+    src: https://raw.githubusercontent.com/a6h15hek/a6h15hek/master/images/portfolio/circle_pattern.svg
+    alt: circle pattern
+- tag: project11
+  className: blue-cd wx2 hx3
+  component: PROJECTCARD
+  metaData:
+    name: MicroApp Suites - Extending the Microfrontend Pattern
+    nameExtraClass: black-cd text-white
+    details: |
+      + A <b>microapp</b> is a small, self contained application that carries its own <b>frontend, backend and database connection in a single monorepo</b>, and can be deployed independently and plugged into any larger application.<br/><br/>
+      + Created a <b>microapp boilerplate</b> to build such plug and play apps, and a <b>common library boilerplate</b> that stores shared java classes, models, functions and react components, so multiple microapps never duplicate the same code.<br/><br/>
+      + Wrote a blog explaining the architecture, use cases and the trade offs of this pattern.
+    timeline: September 2024
+    moreInfo: |
+      An extension of the microfrontend pattern, built to cut down duplication and deployment overhead across applications.
+    chip:
+      - title: blog
+        iconClassName: bi bi-substack
+        link: /blogs
+        assistantMsg: Opening the MicroApp blog!
+      - title: Github(MicroApp)
+        iconClassName: bi bi-github
+        link: https://github.com/a6h15hek/microapp-boilerplate
+        assistantMsg: Opening MicroApp Boilerplate code repository!
+      - title: Github(Common Library)
+        iconClassName: bi bi-github
+        link: https://github.com/a6h15hek/microapp-library-boilerplate
+        assistantMsg: Opening MicroApp Common Library code repository!
+- tag: project12
+  className: purple-cd wx2 hx2
+  component: PROJECTCARD
+  metaData:
+    name: Syndicate - A Multi Persona AI Framework
+    nameExtraClass: black-cd
+    details: |
+      + An experimental framework that runs <b>multiple specialised personas inside a single Large Language Model system</b>.<br/><br/>
+      + Each agent, Quip, Oracle, Byte, Mika and Kira, brings its own strength, so the system adapts its answer from sharp humour to strategic foresight depending on what the moment needs.
+    timeline: July 2025
+    moreInfo: |
+      An experiment in how far personality and role separation can push the quality of an AI conversation.
+    chip:
+      - title: Github
+        iconClassName: bi bi-github text-white
+        link: https://github.com/a6h15hek/syndicate
+        assistantMsg: Opening Syndicate code repository!
+- tag: 39
+  className: gold-cd
+- tag: project13
+  className: red-cd wx2 hx2
+  component: PROJECTCARD
+  metaData:
+    name: SoundSquare - Listen Together, In Real Time
+    nameExtraClass: yellow-cd
+    details: |
+      + Syncs <b>Spotify</b> or <b>YouTube Music</b> to track your listening history and show what your friends are playing, live.<br/><br/>
+      + <b>Jump into the exact same moment</b> of a song your friend is on and listen together, follow people with great taste and connect over shared music.
+    timeline: January 2026
+    moreInfo: |
+      Music is better shared, this one started as a way to keep listening with friends who live in other cities.
+    chip:
+      - title: Github
+        iconClassName: bi bi-github
+        link: https://github.com/a6h15hek/soundsquare
+        assistantMsg: Opening SoundSquare code repository!
 - tag: project8
   className: orange-cd wx2 hx2
   component: PROJECTCARD
@@ -486,9 +599,27 @@
   component: INTROCARD
   metaData:
     info: |
+      - 🏆 Winner of the AWM AI4Tech Global Hackathon 2026 at JP Morgan Chase & Co., for closing the highest number of farm breaks in the Compliance as Code challenge.<br/><br/>
       - Recognized as the first runner-up in the 2022 IEOM Society - 2nd India International Conference Paper Competition for excellence in research and innovation.<br/><br/>
       - As a team lead, secured a cash prize at the EG-100 Educational Game Development Hackathon 2021, organized by CDAC Mumbai and IEEE Bombay Section, with a team of 6 people.<br/><br/>
       - Led a team of 4 people to the finals of the Smart India Hackathon (SIH) 2020, organized by the Ministry of Human Resource Development (MHRD).
+- tag: certificate-msg
+  className: violet-cd wx2
+  component: TEXTCARD
+  selectTags:
+    - certificate
+  metaData:
+    extraClass: text-white
+    text: Hackathon Winner 2026 !🏆✨ See the certificate.
+- tag: certificate
+  className: gold-cd wx2
+  component: IMAGECARD
+  metaData:
+    src: https://raw.githubusercontent.com/a6h15hek/a6h15hek/master/images/portfolio/jpmc_awm_ai4tech_hackathon_winner.jpg
+    alt: Winner - AWM AI4Tech Global Hackathon 2026, JP Morgan Chase & Co.
+    task:
+      link: https://raw.githubusercontent.com/a6h15hek/a6h15hek/master/images/portfolio/jpmc_awm_ai4tech_hackathon_winner.jpg
+      assistantMsg: Opening hackathon winner certificate!
 - tag: resume-msg
   className: gold-cd wx2
   component: TEXTCARD
